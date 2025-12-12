@@ -1,0 +1,100 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    background-color: white;
+    border: 1px solid #ddd;
+}
+
+
+h2 {
+    margin-bottom: 10px;
+    color: #1e3a8a;
+}
+
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+#education {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.education-box {
+    background-color: #ffffff;
+    border-left: 5px solid #1e3a8a; 
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.education-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.education-box h3 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.education-box p {
+    color: #555;
+    margin-bottom: 0;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+.project {
+    margin-bottom: 15px;
+}
+
+.certificate-box img {
+    width: 300px;
+    border: 2px solid #1e3a8a;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
